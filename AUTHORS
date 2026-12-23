@@ -1,0 +1,27 @@
+MGWR 4.0 authors
+
+MGWR 4.0 is developed at the Spatial Data Science Center (SDSC), Florida State
+University. It continues the earlier versions of the MGWR software.
+
+Development team
+
+  Ziqi Li
+  Mehak Sachdeva
+  Jia-Jun Chang
+  Zhipeng Li
+  Chen-Lun Kao
+  Stewart Fotheringham
+
+Past contributors
+
+  Taylor Oshan
+  Wei Kang
+  Hanchen Yu
+  Sarah Bardin
+  Levi Wolf
+
+MGWR 4.0 also contains software with its own copyright, such as:
+
+  GPU-MGWR, Copyright (c) 2026, Jia-Jun Chang, Ziqi Li and Stewart Fotheringham,
+  BSD 3-Clause
+  mgwr, Copyright (c) 2018-, PySAL - mgwr developers, BSD 3-Clause
