@@ -6,8 +6,9 @@ Multiscale GWR in a web portal on your own computer, on the CPU with
 Gaussian kernel; projected or great-circle distances; golden section, interval search or a given
 bandwidth; AICc, AIC, BIC or CV.
 
-> **Pre-release, for the members of the group.** Free to use, but please do not
-> modify or redistribute these files or use them commercially. The licence text has not been chosen yet.
+> **Pre-release, for the members of the group.** MGWR 4.0 will be open source,
+> under the BSD 3-Clause licence. The licence file is not in yet: until then, please do not
+> redistribute these files.
 
 This repository holds the releases only; the source code is elsewhere.
 
