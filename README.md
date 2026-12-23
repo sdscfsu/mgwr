@@ -6,8 +6,8 @@ Multiscale GWR in a web portal on your own computer, on the CPU with
 Gaussian kernel; projected or great-circle distances; golden section, interval search or a given
 bandwidth; AICc, AIC, BIC or CV.
 
-> **Pre-release, for the members of the group.** No licence has been chosen yet: please do not
-> redistribute these files.
+> **Pre-release, for the members of the group.** Free to use, but please do not
+> modify or redistribute these files or use them commercially. The licence text has not been chosen yet.
 
 This repository holds the releases only; the source code is elsewhere.
 
@@ -17,11 +17,12 @@ Click the file for your computer in the newest version's row; no GitHub account 
 version's **release page** has all of its files, including the Python, C++ and R packages, and its
 installation notes.
 
-**Newest version: [b1.20261221.204841.655](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261221.204841.655)**, published 2026-12-22.
+**Newest version: [b1.20261222.210838.676](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261222.210838.676)**, published 2026-12-23.
 
 | Version | Published | Windows | Linux | macOS | Everything |
 |---|---|---|---|---|---|
-| **b1.20261221.204841.655** (newest) | 2026-12-22 | [Download (.zip, 551 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261221.204841.655/mgwr-app-b1.20261221.204841.655-windows-x64.zip) | [Download (.tar.gz, 614 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261221.204841.655/mgwr-app-b1.20261221.204841.655-linux-x64.tar.gz) | [Download (.tar.gz, 134 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261221.204841.655/mgwr-app-b1.20261221.204841.655-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261221.204841.655) |
+| **b1.20261222.210838.676** (newest) | 2026-12-23 | [Download (.zip, 543 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261222.210838.676/mgwr-app-b1.20261222.210838.676-windows-x64.zip) | [Download (.tar.gz, 614 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261222.210838.676/mgwr-app-b1.20261222.210838.676-linux-x64.tar.gz) | [Download (.tar.gz, 134 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261222.210838.676/mgwr-app-b1.20261222.210838.676-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261222.210838.676) |
+| b1.20261221.204841.655 | 2026-12-22 | [Download (.zip, 551 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261221.204841.655/mgwr-app-b1.20261221.204841.655-windows-x64.zip) | [Download (.tar.gz, 614 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261221.204841.655/mgwr-app-b1.20261221.204841.655-linux-x64.tar.gz) | [Download (.tar.gz, 134 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261221.204841.655/mgwr-app-b1.20261221.204841.655-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261221.204841.655) |
 | b1.20261201.233625.498 | 2026-12-02 | [Download (.zip, 531 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261201.233625.498/mgwr-app-b1.20261201.233625.498-windows-x64.zip) | [Download (.tar.gz, 570 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261201.233625.498/mgwr-app-b1.20261201.233625.498-linux-x64.tar.gz) | [Download (.tar.gz, 119 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261201.233625.498/mgwr-app-b1.20261201.233625.498-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261201.233625.498) |
 | b1.20261201.155323.490 | 2026-12-02 | [Download (.zip, 531 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-windows-x64.zip) | [Download (.tar.gz, 570 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-linux-x64.tar.gz) | [Download (.tar.gz, 118 MB)](https://github.com/sdscfsu/mgwr/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr/releases/tag/b1.20261201.155323.490) |
 
@@ -33,8 +34,10 @@ installation notes.
 | Linux x64 (Ubuntu 22.04 or newer) | `mgwr-app-<version>-linux-x64.tar.gz` | `tar -xzf mgwr-app-*.tar.gz && ./mgwr-app` |
 | macOS 14 or newer, Apple Silicon | `mgwr-app-<version>-macos-arm64.tar.gz` | double-click to unpack, then see *macOS* below |
 
-The archive holds one file, the whole app; its first start unpacks the program, which takes about a
-minute on Windows. Keep the file: you start the app from it every time. Releases up to `b1.20261201.233625.498` were a folder instead: start the
+On Windows the archive holds two files, `mgwr-app.exe` and `mgwr-app.data`. Keep them in the same folder
+until the app has started once; after that the data file is not needed. (Releases of 2026-12-22 and before
+have no data file.) On Linux and macOS the archive holds one file. The first start unpacks the program,
+which takes about a minute on Windows. Keep `mgwr-app`: you start the app from it every time. Releases up to `b1.20261201.233625.498` were a folder instead: start the
 `mgwr-app` inside it, and keep the folder whole. If a Mac says *Failed to load Python shared library*,
 its copy of that folder is damaged: download the newest version.
 
